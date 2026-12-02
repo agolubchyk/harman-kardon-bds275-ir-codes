@@ -1,0 +1,250 @@
+Filetype: IR signals file
+Version: 1
+#
+# Harman Kardon BDS 275 / 575 / 277 / 577 Remote Control (NECext, Address 0x8676)
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: B0 00 00 00
+#
+name: Eject
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: DF 00 00 00
+#
+name: Disc
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: B2 00 00 00
+#
+name: HDMI_1
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: AB 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: AC 00 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: AD 00 00 00
+#
+name: Radio
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: B3 00 00 00
+#
+name: Aux
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: B6 00 00 00
+#
+name: USB
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: B5 00 00 00
+#
+name: Comp
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: AE 00 00 00
+#
+name: Pop_Up
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C2 00 00 00
+#
+name: Display
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: B8 00 00 00
+#
+name: Vol_up
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: D1 00 00 00
+#
+name: Ch_prev
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: D0 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: D3 00 00 00
+#
+name: Ch_next
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: CF 00 00 00
+#
+name: Vol_dn
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: D2 00 00 00
+#
+name: Top_Menu
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C3 00 00 00
+#
+name: Surround
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: AF 00 00 00
+#
+name: Prev
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C8 00 00 00
+#
+name: Search_Reverse
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: CD 00 00 00
+#
+name: Play
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: CA 00 00 00
+#
+name: Search_Forward
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: CE 00 00 00
+#
+name: Next
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C9 00 00 00
+#
+name: Replay
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: B7 00 00 00
+#
+name: Pause
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: CB 00 00 00
+#
+name: Stop
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: CC 00 00 00
+#
+name: Repeat
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: B4 00 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: B9 00 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C0 00 00 00
+#
+name: Up
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: BC 00 00 00
+#
+name: Left
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: BD 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: BE 00 00 00
+#
+name: Right
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: BF 00 00 00
+#
+name: Down
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C1 00 00 00
+#
+name: Keypad
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: 3F 00 00 00
+#
+name: Options
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: BB 00 00 00
+#
+name: Program_Red
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C4 00 00 00
+#
+name: Bookmark_Green
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C5 00 00 00
+#
+name: Thumbnail_Yellow
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C6 00 00 00
+#
+name: Zoom_Blue
+type: parsed
+protocol: NECext
+address: 86 76 00 00
+command: C7 00 00 00

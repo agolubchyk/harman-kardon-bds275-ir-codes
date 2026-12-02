@@ -1,0 +1,56 @@
+[[protocols]]
+name = "hk_bds275"
+protocol = "nec"
+[protocols.scancodes]
+# Power & Eject
+0x8676b0 = "KEY_POWER"
+0x8676df = "KEY_EJECTCD"
+
+# Source Buttons
+0x8676b2 = "KEY_DVD"
+0x8676ab = "KEY_F1"
+0x8676ac = "KEY_F2"
+0x8676ad = "KEY_F3"
+0x8676b3 = "KEY_RADIO"
+0x8676b6 = "KEY_AUX"
+0x8676b5 = "KEY_MP3"
+0x8676ae = "KEY_VIDEO"
+
+# Upper Wheel Cluster
+0x8676c2 = "KEY_CONTEXT_MENU"
+0x8676b8 = "KEY_INFO"
+0x8676d1 = "KEY_VOLUMEUP"
+0x8676d0 = "KEY_CHANNELDOWN"
+0x8676d3 = "KEY_MUTE"
+0x8676cf = "KEY_CHANNELUP"
+0x8676d2 = "KEY_VOLUMEDOWN"
+0x8676c3 = "KEY_MEDIA_TOP_MENU"
+0x8676af = "KEY_SOUND"
+
+# Transport Controls
+0x8676c8 = "KEY_PREVIOUSSONG"
+0x8676cd = "KEY_REWIND"
+0x8676ca = "KEY_PLAY"
+0x8676ce = "KEY_FASTFORWARD"
+0x8676c9 = "KEY_NEXTSONG"
+0x8676b7 = "KEY_AGAIN"
+0x8676cb = "KEY_PAUSE"
+0x8676cc = "KEY_STOP"
+0x8676b4 = "KEY_MEDIA_REPEAT"
+
+# Navigation Cluster
+0x8676b9 = "KEY_HOME"
+0x8676c0 = "KEY_BACK"
+0x8676bc = "KEY_UP"
+0x8676bd = "KEY_LEFT"
+0x8676be = "KEY_OK"
+0x8676bf = "KEY_RIGHT"
+0x8676c1 = "KEY_DOWN"
+0x86763f = "KEY_KEYBOARD"
+0x8676bb = "KEY_OPTION"
+
+# Color Keys
+0x8676c4 = "KEY_RED"
+0x8676c5 = "KEY_GREEN"
+0x8676c6 = "KEY_YELLOW"
+0x8676c7 = "KEY_BLUE"
